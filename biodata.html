@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Bio-data of Nikhita Shahapur including academic details, About Me, email contact, and career interests.">
+    <title>Bio-data | Nikhita Shahapur</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION BAR ===================== -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                <span class="brand-logo" aria-hidden="true">NS</span>
+                <span>
+                    <span class="brand-name">Nikhita Shahapur</span>
+                    <span class="brand-sub">Portfolio &amp; Bio-data</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html" class="active">Bio-data</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===================== PAGE BANNER ===================== -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="page-label">Personal Profile</span>
+            <h1>Bio-data</h1>
+            <p>Academic profile, personal introduction, and career interests of Nikhita Shahapur.</p>
+        </div>
+    </section>
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <main class="section">
+        <div class="container stack">
+
+            <!-- Profile Summary Strip -->
+            <section class="card card-static">
+                <div class="biodata-profile">
+                    <div class="biodata-identity">
+                        <img src="images/profile.jpg" alt="Profile avatar for Nikhita Shahapur" class="biodata-avatar">
+                        <div>
+                            <h2>Nikhita Shahapur</h2>
+                            <p>Computer Science and Engineering &bull; 5th Semester &bull; PES Institute of Technology and Management</p>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-sm js-print-btn print-hide">
+                        Print / Save Bio-data
+                    </button>
+                </div>
+            </section>
+
+            <!-- Core Bio-data Table -->
+            <section class="card card-static">
+                <div class="card-title-row">
+                    <div class="icon-box" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h2>Personal &amp; Academic Details</h2>
+                </div>
+
+                <table class="info-table">
+                    <tbody>
+                        <tr>
+                            <th>Name</th>
+                            <td>Nikhita Shahapur</td>
+                        </tr>
+                        <tr>
+                            <th>Course</th>
+                            <td>Bachelor of Engineering</td>
+                        </tr>
+                        <tr>
+                            <th>Branch</th>
+                            <td>Computer Science and Engineering</td>
+                        </tr>
+                        <tr>
+                            <th>College</th>
+                            <td>PES Institute of Technology and Management</td>
+                        </tr>
+                        <tr>
+                            <th>Semester</th>
+                            <td>5th Semester</td>
+                        </tr>
+                        <tr>
+                            <th>Email</th>
+                            <td><a href="mailto:nikhita3005@gmail.com">nikhita3005@gmail.com</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- About Me & Career Interests -->
+            <div class="grid-2">
+                <!-- About Me -->
+                <section class="card card-static">
+                    <div class="card-title-row">
+                        <div class="icon-box" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="12" y1="16" x2="12" y2="12"></line>
+                                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                            </svg>
+                        </div>
+                        <h2>About Me</h2>
+                    </div>
+
+                    <p style="color: var(--text-main); font-size: 0.96rem;">
+                        I am an enthusiastic Computer Science and Engineering student interested in learning new
+                        technologies, programming and software development. I enjoy working on academic projects
+                        and continuously improving my technical knowledge.
+                    </p>
+                </section>
+
+                <!-- Career Interests -->
+                <section class="card card-static">
+                    <div class="card-title-row">
+                        <div class="icon-box" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="6"></circle>
+                                <circle cx="12" cy="12" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h2>Career Interests</h2>
+                    </div>
+
+                    <ul class="clean-list" style="margin-bottom: 1.2rem;">
+                        <li><strong>Software Development</strong></li>
+                        <li><strong>Web Development</strong></li>
+                        <li><strong>Database Management</strong></li>
+                    </ul>
+
+                    <div class="tag-list">
+                        <span class="tag">Software Development</span>
+                        <span class="tag">Web Development</span>
+                        <span class="tag">Database Management</span>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Declaration Section -->
+            <section class="card card-static declaration-box">
+                <h2 style="font-size: 1.25rem; margin-bottom: 0.65rem;">Declaration</h2>
+                <p>
+                    I hereby declare that the information provided above is true and accurate to the best of my
+                    knowledge and belief.
+                </p>
+
+                <div class="declaration-sign">
+                    <div class="signature-block" style="margin-left: auto;">
+                        <p style="font-size: 0.85rem; color: var(--text-muted);">Signature</p>
+                        <div class="signature-line">Nikhita Shahapur</div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="currentYear">2026</span> Nikhita Shahapur. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Scroll back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom JavaScript & jQuery File -->
+    <script src="script.js"></script>
+</body>
+</html>

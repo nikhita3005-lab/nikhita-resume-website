@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page for Nikhita Shahapur with email link and interactive message form.">
+    <title>Contact | Nikhita Shahapur</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVIGATION BAR ===================== -->
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="brand">
+                <span class="brand-logo" aria-hidden="true">NS</span>
+                <span>
+                    <span class="brand-name">Nikhita Shahapur</span>
+                    <span class="brand-sub">Portfolio &amp; Bio-data</span>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav aria-label="Main navigation">
+                <ul class="nav-links" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===================== PAGE BANNER ===================== -->
+    <section class="page-banner">
+        <div class="container">
+            <span class="page-label">Get In Touch</span>
+            <h1>Contact Me</h1>
+            <p>Thank you for visiting my portfolio! Feel free to contact me through email for questions, suggestions or opportunities.</p>
+        </div>
+    </section>
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <main class="section">
+        <div class="container stack">
+
+            <!-- Three Contact Detail Cards -->
+            <section class="grid-3" aria-label="Contact details">
+                <!-- Name Card -->
+                <article class="card contact-card">
+                    <div class="icon-box" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Name</h3>
+                    <p class="contact-value">Nikhita Shahapur<br>Computer Science and Engineering Student</p>
+                </article>
+
+                <!-- Email Card -->
+                <article class="card contact-card">
+                    <div class="icon-box" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Email Address</h3>
+                    <p class="contact-value">
+                        <a href="mailto:nikhita3005@gmail.com">nikhita3005@gmail.com</a>
+                    </p>
+                    <div class="contact-actions">
+                        <a href="mailto:nikhita3005@gmail.com" class="btn btn-primary btn-sm">Send Email</a>
+                        <button type="button" class="btn btn-outline btn-sm js-copy-btn" data-copy="nikhita3005@gmail.com" data-label="Email address">Copy</button>
+                    </div>
+                </article>
+
+                <!-- College Card -->
+                <article class="card contact-card">
+                    <div class="icon-box" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                            <path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"></path>
+                        </svg>
+                    </div>
+                    <h3>College</h3>
+                    <p class="contact-value">PES Institute of Technology and Management<br>5th Semester, B.E. (CSE)</p>
+                </article>
+            </section>
+
+            <!-- Contact Form & Connect Info Panel -->
+            <section class="contact-layout">
+                <!-- Interactive Contact Form (Validated by jQuery) -->
+                <div class="card card-static">
+                    <div class="section-heading" style="margin-bottom: 1.3rem;">
+                        <h2>Send a Message</h2>
+                        <p>Fill out the form below to try the interactive JavaScript/jQuery validation.</p>
+                    </div>
+
+                    <form id="contactForm" novalidate>
+                        <div class="grid-2" style="gap: 1rem;">
+                            <div class="form-group">
+                                <label for="senderName">Your Name</label>
+                                <input type="text" id="senderName" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="senderEmail">Your Email</label>
+                                <input type="email" id="senderEmail" class="form-control" placeholder="name@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="senderSubject">Subject</label>
+                            <input type="text" id="senderSubject" class="form-control" placeholder="Enter message subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="senderMessage">Message</label>
+                            <textarea id="senderMessage" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+
+                        <!-- Feedback alert animated with jQuery -->
+                        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+
+                        <p class="form-note">
+                            Note: This is a front-end demo form compatible with GitHub Pages. To reach me directly,
+                            please email <a href="mailto:nikhita3005@gmail.com">nikhita3005@gmail.com</a>.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Navy Info Panel -->
+                <aside class="card card-static connect-panel">
+                    <h3>Let's Connect</h3>
+                    <p>
+                        Thank you for visiting my portfolio! Feel free to contact me through email for
+                        questions, suggestions or opportunities.
+                    </p>
+
+                    <ul class="connect-list">
+                        <li>
+                            <div>
+                                <strong>Name</strong>
+                                <span>Nikhita Shahapur</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:nikhita3005@gmail.com" style="color: #93c5fd; text-decoration: underline;">nikhita3005@gmail.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>College</strong>
+                                <span>PES Institute of Technology and Management</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Quick Links</strong>
+                                <span>
+                                    <a href="resume.html" style="color: #93c5fd; text-decoration: underline;">View Resume</a>
+                                    &nbsp;&bull;&nbsp;
+                                    <a href="biodata.html" style="color: #93c5fd; text-decoration: underline;">View Bio-data</a>
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                </aside>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="currentYear">2026</span> Nikhita Shahapur. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Scroll back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- Toast Notification for Copy-to-Clipboard -->
+    <div class="toast-msg" id="toastMsg" role="status" aria-live="polite"></div>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom JavaScript & jQuery File -->
+    <script src="script.js"></script>
+</body>
+</html>
